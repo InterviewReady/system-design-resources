@@ -106,7 +106,7 @@ These are the best resources for System Design on the Internet.
 ## Rate Limiting
 - [Circuit Breaker Algorithm](https://martinfowler.com/bliki/CircuitBreaker.html)
 - [Uber Rate Limiter](https://github.com/uber-go/ratelimit/blob/master/ratelimit.go)
-- [Design a Rate Limiter (SystemCraft)](https://systemcraft.in/hld/RateLimiter/)
+- [Design a Rate Limiter (SystemCraft)](https://systemcraft.in/hld/RateLimiter/?ref=PL-IR)
 
 ##
 ## In Memory Database - Redis

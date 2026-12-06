@@ -143,6 +143,7 @@ These are the best resources for System Design on the Internet.
 
 - [API Design at Airbnb](https://medium.com/airbnb-engineering/building-services-at-airbnb-part-1-c4c1d8fa811b)
 - [Swagger APIs](https://swagger.io/docs/specification/about/)
+- [Cloud Data Status MCP](https://github.com/theluckystrike/cloud-data-status-mcp)
 
 ##
 ## NoSQL Database Internals

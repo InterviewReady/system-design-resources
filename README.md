@@ -328,3 +328,4 @@ These are the best resources for System Design on the Internet.
 - [WhitePapers](https://interviewready.io/blog/white-papers-worth-reading-for-software-engineers)
 - [InterviewReady Videos](https://interviewready.io?source=github)
 - [System Design Online Judge](https://interviewready.io/question-list/system-design-judge)
+- [System Design & Project Deep-Dive Interview Guide (2026)](https://offerwoo.com/en/blog/system-design-project-deepdive-guide-2026/)
